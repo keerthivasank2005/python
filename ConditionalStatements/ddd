@@ -1,0 +1,17 @@
+#Simple calculator (using only conditionals)
+
+
+x=int(input("Enter the number1:"))
+y=int(input("Enter the number2:"))
+
+c=x+y
+d=x-y
+e=x*y
+f=x/y
+
+if(x+y):
+    print("Add",c)
+elif(x-y):
+    print("num2 is greater") 
+else:
+    print("num3 is greater")

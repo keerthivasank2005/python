@@ -1,0 +1,76 @@
+#Checkifanumberispositive,negative,orzero
+
+num=int(input("Enter the number:"))
+if(num>0):
+    print("Positive number")
+elif(num<0):
+    print("Negative number ")
+else:
+    print("Zero")
+
+
+#Find the greatest of three numbers
+
+num1=int(input("Enter the number1:"))
+num2=int(input("Enter the number2:"))
+num3=int(input("Enter the number3:"))
+if(num1>num2 and num1>num3):
+    print("num1 is greater")
+elif(num2>num3 and num2>num1):
+    print("num2 is greater") 
+else:
+    print("num3 is greater")
+
+
+#Grade calculator
+
+mark=int(input("Enter the Mark:"))
+if(mark>=80):
+    print("A grade")
+elif(60<=mark>80):
+    print("B grade")
+elif(35<=mark>60):
+    print("C grade")
+else:
+    print("Fail")
+
+
+# Check if number is zero, even or odd
+
+a=int(input("Enter the number:"))
+if(a==0):
+    print("zero")
+elif(a%2==0):
+    print("even")
+else:
+    print("odd")
+
+
+#Check Type of Triangle (by sides) ( Equilateral Triangle, Isosceles Triangle, Scalene Triangle)
+
+
+c=int(input("Enter the equal sides of triangle:"))
+if(c==3):
+    print("Equilateral Triangle")
+elif(c==2):
+    print("Isosceles Triangle")
+else:
+    print("Scalene Triangle")
+
+
+#Simple calculator (using only conditionals)
+
+x=int(input("Enter the number1:"))
+y=int(input("Enter the number2:"))
+
+operator=input("Enter the operator")
+if(operator=="+"):
+    print("Result=",x+y)
+elif(operator=="-"):
+    print("Result=",x-y)
+elif(operator=="-"):
+    print("Result=",x*y)
+elif(operator=="-"):
+    print("Result=",x/y)
+else:
+    print("invaild oparator")
